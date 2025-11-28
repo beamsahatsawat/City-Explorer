@@ -1,0 +1,6 @@
+<FilesMatch "^(edit.php|other-file.php)$">
+    AuthName "Editing a city..."
+    AuthType Basic
+    AuthUserFile "C:/Users/Personal/Desktop/cities/.htpasswd"
+    Require valid-user
+</FilesMatch>
